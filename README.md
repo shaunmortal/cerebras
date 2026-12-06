@@ -23,6 +23,7 @@
 <p align="center"><a href="#why-cerebras"><img src="media/demo.svg" alt="A live run: the browser on the Cerebras article with the line Founded in 2015 highlighted, and the side panel showing three model calls of 741, 423 and 406 milliseconds at 1,770 to 2,554 tokens a second, the answer, Cerebras Systems was founded in 2015, and a total of $0.0011." width="900"></a></p>
 
 <p align="center">
+  <a href="#before-and-after-cerebras">Before / after</a> ·
   <a href="#install-in-2-minutes">Install</a> ·
   <a href="#tasks-to-try">Tasks to try</a> ·
   <a href="#why-cerebras">Why Cerebras</a> ·
@@ -34,6 +35,14 @@
 </p>
 
 ---
+
+## Before and after Cerebras
+
+<p align="center"><img src="media/before-after.svg" alt="Before and after Cerebras. Wait per model call: 4 to 20 seconds on Gemini's free tier in the original version, 0.4 to 0.7 seconds on Cerebras. The same 3-step task: about 12 to 60 seconds before, an estimate; 1.6 seconds and $0.0011 after, measured. Before, every old page snapshot and screenshots went to the model; after, text with refs and only the latest snapshot. Before, no speed or cost per step, no spending limit, and a rate limit stopped the task; after, milliseconds, tokens per second and cost on every step, a hard $5 cap, and rate limits are waited out." width="900"></p>
+
+The first version of this extension ran on Gemini's free tier, where its own code notes each model call took
+4–20 s. On Cerebras each step takes under a second, and we rebuilt the loop around that speed:
+only the latest page snapshot is sent, every step shows its time and cost, and spending is capped.
 
 ## Install in 2 minutes
 

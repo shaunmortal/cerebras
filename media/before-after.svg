@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="610" viewBox="0 0 1280 610" role="img" aria-labelledby="t d">
+<title id="t">Before and after Cerebras</title>
+<desc id="d">The original version on Gemini's free tier compared with this version on Cerebras. Wait per model call: 4 to 20 seconds before, 0.4 to 0.7 seconds after. The same 3-step task: about 12 to 60 seconds of model time before, an estimate; 1.6 seconds and $0.0011 after, measured. What goes to the model: every old page snapshot plus screenshots before; text with refs and only the latest snapshot after. Speed and cost per step: not shown before; milliseconds, tokens per second and dollars on every step after. Spending limit: none before; a hard $5 cap after. Hitting a rate limit: the task stops with an error before; the agent waits, says so and carries on after.</desc>
+<style>
+  .ink{fill:#0b0c10}.muted{fill:#5b5f6b}.card{fill:#ffffff;stroke:#e7e1da}.hot{fill:#fff1ea;stroke:#f05a28}.accent{fill:#f05a28}.rule{stroke:#e7e1da}
+  .bad{fill:#b42318}.good{fill:#16794c}.pillmuted{fill:#eeebe7}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){.ink{fill:#f3f4f6}.muted{fill:#a3a7b3}.card{fill:#1b1d23;stroke:#2c2f37}.hot{fill:#3a1f14;stroke:#f05a28}.rule{stroke:#2c2f37}.bad{fill:#f87171}.good{fill:#4ade80}.pillmuted{fill:#2c2f37}}
+</style>
+
+<text class="ink" x="40" y="54" font-size="28" font-weight="700">Before and after Cerebras</text>
+<text class="muted" x="40" y="86" font-size="17">The original version of this extension, then this one, for the same kind of task.</text>
+
+<rect class="card" x="290" y="112" width="460" height="448" rx="18" stroke-width="1.5"/>
+<rect class="hot" x="770" y="112" width="470" height="448" rx="18" stroke-width="2"/>
+
+<rect class="pillmuted" x="310" y="128" width="250" height="34" rx="17"/>
+<text class="ink" x="435" y="151" font-size="15" font-weight="700" text-anchor="middle">Before · Gemini free tier</text>
+<rect class="accent" x="790" y="128" width="200" height="34" rx="17"/>
+<text x="890" y="151" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">After · on Cerebras</text>
+
+<g class="rule" stroke-width="1.5">
+  <line x1="40" y1="236" x2="1240" y2="236"/><line x1="40" y1="300" x2="1240" y2="300"/><line x1="40" y1="364" x2="1240" y2="364"/><line x1="40" y1="428" x2="1240" y2="428"/><line x1="40" y1="492" x2="1240" y2="492"/>
+</g>
+
+<g font-size="16" font-weight="700" class="ink">
+  <text x="40" y="210">Wait per model call</text>
+  <text x="40" y="274">Same 3-step task</text>
+  <text x="40" y="338">What goes to the model</text>
+  <text x="40" y="402">Speed and cost per step</text>
+  <text x="40" y="466">Spending limit</text>
+  <text x="40" y="530">Hitting a rate limit</text>
+</g>
+
+<g font-size="17">
+  <text x="312" y="210"><tspan class="bad" font-weight="800">✕ </tspan><tspan class="ink" font-weight="700" font-size="22">4–20 s</tspan></text>
+  <text x="312" y="274"><tspan class="bad" font-weight="800">✕ </tspan><tspan class="ink">about 12–60 s</tspan><tspan class="muted" font-size="15"> (estimate)</tspan></text>
+  <text x="312" y="338"><tspan class="bad" font-weight="800">✕ </tspan><tspan class="ink">every old page snapshot, plus screenshots</tspan></text>
+  <text x="312" y="402"><tspan class="bad" font-weight="800">✕ </tspan><tspan class="ink">not shown</tspan></text>
+  <text x="312" y="466"><tspan class="bad" font-weight="800">✕ </tspan><tspan class="ink">none</tspan></text>
+  <text x="312" y="530"><tspan class="bad" font-weight="800">✕ </tspan><tspan class="ink">the task stops with an error</tspan></text>
+</g>
+
+<g font-size="17">
+  <text x="792" y="210"><tspan class="good" font-weight="800">✓ </tspan><tspan class="accent" font-weight="700" font-size="22">0.4–0.7 s</tspan></text>
+  <text x="792" y="274"><tspan class="good" font-weight="800">✓ </tspan><tspan class="accent" font-weight="700" font-size="22">1.6 s</tspan><tspan class="ink"> · $0.0011</tspan><tspan class="muted" font-size="15"> (measured)</tspan></text>
+  <text x="792" y="338"><tspan class="good" font-weight="800">✓ </tspan><tspan class="ink">text with refs, latest snapshot only</tspan></text>
+  <text x="792" y="402"><tspan class="good" font-weight="800">✓ </tspan><tspan class="ink">ms · tok/s · $ on every step</tspan></text>
+  <text x="792" y="466"><tspan class="good" font-weight="800">✓ </tspan><tspan class="ink">hard $5 cap</tspan></text>
+  <text x="792" y="530"><tspan class="good" font-weight="800">✓ </tspan><tspan class="ink">waits, says so, carries on</tspan></text>
+</g>
+
+<text class="muted" x="40" y="592" font-size="13.5">Before: the original extension; 4–20 s per call is from its own code notes, and 12–60 s is 3 calls at that rate. After: a live run on the Cerebras API.</text>
+</svg>
