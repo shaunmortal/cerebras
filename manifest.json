@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Browser Agent",
+  "version": "0.1.0",
+  "description": "An AI agent that works in your browser on your instructions.",
+  "minimum_chrome_version": "140",
+  "action": { "default_title": "Open Browser Agent" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["sidePanel", "tabs", "scripting", "debugger", "storage"],
+  "host_permissions": ["<all_urls>"]
+}

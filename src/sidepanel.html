@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browser Agent</title>
+  <style>
+    :root {
+      --bg: #faf9f7; --surface: #ffffff; --text: #1f1e1d; --muted: #6b6a68; --border: #e3e1dc;
+      --accent: #c96442; --accent-text: #ffffff; --user: #f0eee9; --danger: #b42318; --notice: #8a6d1d;
+      color-scheme: light dark; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1f1e1d; --surface: #2a2927; --text: #ecebe8; --muted: #a3a19c; --border: #3b3a37;
+        --accent: #d97757; --accent-text: #1f1e1d; --user: #33322f; --danger: #f97066; --notice: #e2c26b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; height: 100vh; display: flex; flex-direction: column; background: var(--bg); color: var(--text); }
+    header { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    header strong { flex: 1; }
+    button { font: inherit; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+    button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+    button:disabled { opacity: .5; cursor: default; }
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+    #settings { display: grid; gap: 10px; padding: 12px; border-bottom: 1px solid var(--border); background: var(--surface); }
+    #settings[hidden] { display: none; }
+    label { display: grid; gap: 4px; color: var(--muted); }
+    label.check { display: flex; align-items: center; gap: 8px; color: var(--text); }
+    input, select, textarea { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 8px; }
+    .hint { margin: 0; color: var(--muted); font-size: 12px; }
+    #log { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+    .entry { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .user { align-self: flex-end; max-width: 90%; background: var(--user); padding: 8px 12px; border-radius: 12px; }
+    .progress { color: var(--muted); font-style: italic; font-size: 13px; }
+    .action { color: var(--muted); font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; padding-left: 10px; border-left: 2px solid var(--border); }
+    .notice { color: var(--notice); font-size: 13px; }
+    .error { color: var(--danger); }
+    .permission { background: var(--surface); border: 1px solid var(--accent); border-radius: 10px; padding: 10px; display: grid; gap: 8px; }
+    .permission div { display: flex; gap: 8px; }
+    .empty { color: var(--muted); text-align: center; margin: auto; max-width: 260px; }
+    .status { margin: 0; padding: 6px 12px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--border); }
+    .status[hidden] { display: none; }
+    #composer { display: flex; gap: 8px; padding: 10px 12px; border-top: 1px solid var(--border); align-items: flex-end; }
+    #composer textarea { flex: 1; resize: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Browser Agent</strong>
+    <button id="new-chat" type="button">New chat</button>
+    <button id="toggle-settings" type="button" aria-expanded="false" aria-controls="settings">Settings</button>
+  </header>
+
+  <form id="settings" hidden>
+    <label>AI provider
+      <select id="provider">
+        <option value="cerebras">Cerebras (fastest)</option>
+        <option value="gemini">Google Gemini (free key)</option>
+        <option value="anthropic">Anthropic Claude</option>
+      </select>
+    </label>
+    <label><span id="key-label">API key</span>
+      <input id="api-key" type="password" autocomplete="off" spellcheck="false" required>
+    </label>
+    <label>Model
+      <select id="model"></select>
+    </label>
+    <p id="provider-hint" class="hint"></p>
+    <label class="check"><input id="act-without-asking" type="checkbox"> Act on any site without asking first</label>
+    <button class="primary" type="submit">Save</button>
+    <button id="forget-sites" type="button">Forget allowed sites</button>
+    <p class="hint">Your key stays in this browser's extension storage and is only sent to the provider you pick. Saving starts a new chat.</p>
+  </form>
+
+  <main id="log" aria-live="polite"></main>
+  <p id="status" class="status" role="status" hidden>Working… each step can take a few seconds. Press Stop to cancel.</p>
+
+  <form id="composer">
+    <textarea id="prompt" rows="3" placeholder="Tell the agent what to do… (Enter to send, Shift+Enter for a new line)" aria-label="Instruction" required></textarea>
+    <button id="send" class="primary" type="submit">Send</button>
+    <button id="stop" type="button" hidden>Stop</button>
+  </form>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>
