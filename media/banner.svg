@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+<title id="t">Browser Agent on Cerebras</title>
+<desc id="d">Browser Agent: your browser, driven at 2,500 tokens a second. A Chrome side-panel agent on Cerebras that reads the page, clicks, types, and shows the speed and cost of every step. A card shows a live run: steps of 741 and 423 milliseconds at 1,770 and 2,447 tokens a second, then the answer, founded in 2015, for $0.0011 in total.</desc>
+<style>
+  .bg{fill:#faf7f4}.ink{fill:#0b0c10}.muted{fill:#5b5f6b}.card{fill:#ffffff;stroke:#e7e1da}.rule{stroke:#ece6df}.okchip{fill:#e8f6ee}.ok{fill:#16794c}.accent{fill:#f05a28}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  @media (prefers-color-scheme: dark){.bg{fill:#111216}.ink{fill:#f3f4f6}.muted{fill:#a3a7b3}.card{fill:#1b1d23;stroke:#2c2f37}.rule{stroke:#2c2f37}.okchip{fill:#13301f}.ok{fill:#4ade80}}
+</style>
+<defs>
+  <radialGradient id="g" cx="1030" cy="260" r="360" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f05a28" stop-opacity=".16"/><stop offset="1" stop-color="#f05a28" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="1280" height="420" rx="28"/></clipPath>
+  <path id="bolt" d="M7 0 L0 9.5 H5 L3.5 17 L11 6.5 H6 Z"/>
+</defs>
+<rect class="bg" width="1280" height="420" rx="28"/>
+<rect width="1280" height="420" fill="url(#g)" clip-path="url(#c)"/>
+
+<path class="accent" d="M80 52 L80 98 L91.5 87 L100 105 L108.5 101 L100 83.5 L115.5 83.5 Z"/>
+<text class="ink" x="130" y="88" font-size="30" font-weight="600" letter-spacing="2.6">BROWSER AGENT</text>
+
+<rect class="accent" x="846" y="50" width="354" height="52" rx="26"/>
+<use href="#bolt" transform="translate(872,67)" fill="#ffffff"/>
+<text x="1036" y="83" font-size="20" font-weight="600" fill="#ffffff" text-anchor="middle">Open source · Runs on Cerebras</text>
+
+<text class="ink" font-size="58" font-weight="700" letter-spacing="-1.4"><tspan x="77" y="206">Your browser, driven</tspan><tspan x="77" y="274">at <tspan class="accent">2,500 tokens/s</tspan>.</tspan></text>
+<text class="muted" font-size="23"><tspan x="79" y="332">A Chrome side-panel agent: it reads the page, clicks,</tspan><tspan x="79" y="364">types, and shows the speed and cost of every step.</tspan></text>
+
+<g transform="translate(846,140)">
+  <rect class="card" width="354" height="244" rx="18" stroke-width="1.5"/>
+  <text class="muted" x="22" y="34" font-size="14">Search Wikipedia for Cerebras Systems…</text>
+  <line class="rule" x1="22" y1="50" x2="332" y2="50" stroke-width="1.5"/>
+  <use href="#bolt" class="accent" transform="translate(22,64)"/>
+  <text class="mono accent" x="42" y="78" font-size="15" font-weight="600">741 ms · 1,770 tok/s</text>
+  <text class="mono ink" x="42" y="100" font-size="14">type "Cerebras Systems" ↵</text>
+  <use href="#bolt" class="accent" transform="translate(22,120)"/>
+  <text class="mono accent" x="42" y="134" font-size="15" font-weight="600">423 ms · 2,447 tok/s</text>
+  <text class="mono ink" x="42" y="156" font-size="14">read the page text</text>
+  <rect class="okchip" x="16" y="176" width="322" height="52" rx="12"/>
+  <text class="ink" x="32" y="207" font-size="18" font-weight="700">Founded in 2015.</text>
+  <text class="ok" x="322" y="207" font-size="14" font-weight="600" text-anchor="end">$0.0011 total</text>
+</g>
+</svg>

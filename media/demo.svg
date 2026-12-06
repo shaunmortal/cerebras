@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="750" viewBox="0 0 1280 750" role="img" aria-labelledby="t d">
+<title id="t">A live run of the agent on Cerebras</title>
+<desc id="d">A browser window on the Cerebras article, with the line "Founded in 2015" highlighted, beside the agent's side panel. The panel shows the instruction, three model calls of 741, 423 and 406 milliseconds at 1,770 to 2,554 tokens a second, the answer "Cerebras Systems was founded in 2015", a spending-cap bar at $0.0011 of $5, and a total of 3 model calls, 1.6 seconds and $0.0011. Timings and cost come from a live run of the agent on the Cerebras API against a test copy of the page.</desc>
+<style>
+  .bg{fill:#faf7f4}.ink{fill:#0b0c10}.muted{fill:#5b5f6b}.card{fill:#ffffff;stroke:#e7e1da}.bar{fill:#f3efea}.rule{stroke:#ece6df}.skel{fill:#ece7e1}
+  .userchip{fill:#fff1ea}.okchip{fill:#e8f6ee}.ok{fill:#16794c}.accent{fill:#f05a28}.pill{fill:#0b0c10}.pilltext{fill:#ffffff}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .serif{font-family:Georgia,"Times New Roman",serif}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#111216}.ink{fill:#f3f4f6}.muted{fill:#a3a7b3}.card{fill:#1b1d23;stroke:#2c2f37}.bar{fill:#22252c}.rule{stroke:#2c2f37}.skel{fill:#2a2d34}
+    .userchip{fill:#3a1f14}.okchip{fill:#13301f}.ok{fill:#4ade80}.pill{fill:#f3f4f6}.pilltext{fill:#0b0c10}
+  }
+</style>
+<defs>
+  <radialGradient id="g" cx="640" cy="420" r="560" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f05a28" stop-opacity=".12"/><stop offset="1" stop-color="#f05a28" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="1280" height="750" rx="28"/></clipPath>
+  <clipPath id="win"><rect x="60" y="170" width="760" height="500" rx="16"/></clipPath>
+  <path id="bolt" d="M7 0 L0 9.5 H5 L3.5 17 L11 6.5 H6 Z"/>
+</defs>
+<rect class="bg" width="1280" height="750" rx="28"/>
+<rect width="1280" height="750" fill="url(#g)" clip-path="url(#c)"/>
+
+<rect class="pill" x="44" y="40" width="300" height="52" rx="26"/>
+<circle cx="74" cy="66" r="7" fill="#f05a28"/>
+<text class="pilltext" x="92" y="73" font-size="19" font-weight="600">Live run · gpt-oss-120b</text>
+
+<text class="ink" x="640" y="146" font-size="46" font-weight="700" letter-spacing="-1" text-anchor="middle">Answered in <tspan class="accent">3 steps</tspan> and 1.6 seconds.</text>
+
+<g transform="translate(0,20)">
+<!-- browser window -->
+<rect class="card" x="60" y="170" width="760" height="500" rx="16" stroke-width="1.5"/>
+<g clip-path="url(#win)">
+  <rect class="bar" x="60" y="170" width="760" height="48"/>
+  <circle cx="86" cy="194" r="6" fill="#ff5f57"/><circle cx="106" cy="194" r="6" fill="#febc2e"/><circle cx="126" cy="194" r="6" fill="#28c840"/>
+  <rect class="card" x="150" y="181" width="520" height="26" rx="13" stroke-width="1"/>
+  <text class="mono muted" x="168" y="199" font-size="14">en.wikipedia.org/wiki/Cerebras</text>
+</g>
+<text class="serif ink" x="100" y="262" font-size="36">Cerebras</text>
+<text class="muted" x="101" y="288" font-size="14">From Wikipedia, the free encyclopedia</text>
+<line class="rule" x1="100" y1="304" x2="780" y2="304" stroke-width="1.5"/>
+<text class="ink" font-size="18"><tspan x="100" y="342">Cerebras Systems Inc. is an American artificial intelligence</tspan><tspan x="100" y="372">company.</tspan></text>
+<rect x="94" y="384" width="420" height="34" rx="6" fill="#f05a28" fill-opacity=".18"/>
+<text class="ink" x="100" y="407" font-size="18" font-weight="600">Founded in 2015 by Andrew Feldman and others,</text>
+<text class="ink" x="100" y="442" font-size="18">it is headquartered in Sunnyvale, California.</text>
+<rect class="skel" x="100" y="474" width="660" height="12" rx="6"/>
+<rect class="skel" x="100" y="500" width="600" height="12" rx="6"/>
+<rect class="skel" x="100" y="526" width="640" height="12" rx="6"/>
+<rect class="skel" x="100" y="552" width="420" height="12" rx="6"/>
+<rect class="skel" x="100" y="592" width="620" height="12" rx="6"/>
+<rect class="skel" x="100" y="618" width="380" height="12" rx="6"/>
+<path class="accent" d="M524 398 L524 430 L532 422.5 L538 435 L544 432 L538 420 L549 420 Z" stroke="#ffffff" stroke-width="1.5"/>
+
+<!-- side panel -->
+<rect class="card" x="840" y="170" width="380" height="500" rx="16" stroke-width="1.5"/>
+<text class="ink" x="862" y="204" font-size="16" font-weight="700">Browser Agent</text>
+<text class="muted" x="1198" y="204" font-size="13" text-anchor="end">Cerebras · gpt-oss-120b</text>
+<line class="rule" x1="862" y1="220" x2="1198" y2="220" stroke-width="1.5"/>
+<rect class="userchip" x="860" y="234" width="340" height="62" rx="12"/>
+<text class="ink" font-size="15"><tspan x="876" y="260">Search Wikipedia for Cerebras Systems</tspan><tspan x="876" y="282">and tell me the year it was founded.</tspan></text>
+
+<use href="#bolt" class="accent" transform="translate(862,314)"/>
+<text class="mono accent" x="882" y="328" font-size="14" font-weight="600">741 ms · 1,770 tok/s</text>
+<text class="mono ink" x="882" y="350" font-size="13">type_text "Cerebras Systems" + Enter</text>
+
+<use href="#bolt" class="accent" transform="translate(862,372)"/>
+<text class="mono accent" x="882" y="386" font-size="14" font-weight="600">423 ms · 2,447 tok/s</text>
+<text class="mono ink" x="882" y="408" font-size="13">get_page_text</text>
+
+<use href="#bolt" class="accent" transform="translate(862,430)"/>
+<text class="mono accent" x="882" y="444" font-size="14" font-weight="600">406 ms · 2,554 tok/s</text>
+
+<rect class="okchip" x="860" y="462" width="340" height="60" rx="12"/>
+<text class="ink" x="876" y="498" font-size="16" font-weight="700">Cerebras Systems was founded in 2015.</text>
+
+<text class="muted" x="862" y="560" font-size="13">Spending cap</text>
+<text class="muted" x="1198" y="560" font-size="13" text-anchor="end">$0.0011 of $5</text>
+<rect class="skel" x="862" y="572" width="336" height="8" rx="4"/>
+<rect class="accent" x="862" y="572" width="6" height="8" rx="4"/>
+<line class="rule" x1="862" y1="610" x2="1198" y2="610" stroke-width="1.5"/>
+<text class="muted" x="862" y="642" font-size="14">3 model calls · 1.6 s</text>
+<text class="ok" x="1198" y="642" font-size="14" font-weight="700" text-anchor="end">$0.0011 total</text>
+
+<text class="muted" x="640" y="706" font-size="14" text-anchor="middle">Timings and cost from a live run of the agent on the Cerebras API, against a test copy of the page.</text>
+</g>
+</svg>
