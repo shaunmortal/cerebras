@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+<title id="t">How it works</title>
+<desc id="d">A loop of four steps. 1, your instruction in the side panel. 2, read the page: visible elements, each with a stable ref such as ref_12. 3, Cerebras gpt-oss-120b picks the next tool calls in about half a second. 4, act: real clicks and keys through the Chrome DevTools Protocol. After every action a new page snapshot goes back to step 3, until the model answers; the answer appears in the side panel with the time, speed and cost of every step.</desc>
+<style>
+  .ink{fill:#0b0c10}.muted{fill:#5b5f6b}.card{fill:#ffffff;stroke:#e7e1da}.hot{fill:#fff1ea;stroke:#f05a28}.accent{fill:#f05a28}.okchip{fill:#e8f6ee;stroke:#bfe3cd}.ok{fill:#16794c}
+  .wire{stroke:#b9b1a8;fill:none;stroke-width:2.5}.head{fill:#b9b1a8}.labelbg{fill:#ffffff}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  @media (prefers-color-scheme: dark){.ink{fill:#f3f4f6}.muted{fill:#a3a7b3}.card{fill:#1b1d23;stroke:#2c2f37}.hot{fill:#3a1f14;stroke:#f05a28}.okchip{fill:#13301f;stroke:#1f5a36}.ok{fill:#4ade80}.wire{stroke:#5b606c}.head{fill:#5b606c}.labelbg{fill:#0d1117}}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0 0 L10 5 L0 10 Z"/></marker></defs>
+
+<rect class="okchip" x="620" y="20" width="360" height="52" rx="26" stroke-width="1.5"/>
+<text class="ink" x="800" y="52" font-size="16" font-weight="700" text-anchor="middle">Answer · <tspan class="ok">ms · tok/s · $ per step</tspan></text>
+<path class="wire" d="M800 128 V80" marker-end="url(#a)"/>
+
+<g transform="translate(30,130)">
+  <rect class="card" width="260" height="150" rx="18" stroke-width="1.5"/>
+  <circle class="accent" cx="34" cy="38" r="16"/><text x="34" y="44" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <text class="ink" x="60" y="45" font-size="20" font-weight="700">Your instruction</text>
+  <text class="muted" font-size="15"><tspan x="22" y="88">Plain words, typed in</tspan><tspan x="22" y="112">Chrome's side panel.</tspan></text>
+</g>
+<path class="wire" d="M292 205 H346" marker-end="url(#a)"/>
+
+<g transform="translate(350,130)">
+  <rect class="card" width="260" height="150" rx="18" stroke-width="1.5"/>
+  <circle class="accent" cx="34" cy="38" r="16"/><text x="34" y="44" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <text class="ink" x="60" y="45" font-size="20" font-weight="700">Read the page</text>
+  <text class="muted" font-size="15"><tspan x="22" y="88">Visible elements, each</tspan><tspan x="22" y="112">with a stable ref:</tspan></text>
+  <text class="mono accent" x="22" y="136" font-size="14" font-weight="600">searchbox [ref_12]</text>
+</g>
+<path class="wire" d="M612 205 H666" marker-end="url(#a)"/>
+
+<g transform="translate(670,130)">
+  <rect class="hot" width="260" height="150" rx="18" stroke-width="2"/>
+  <circle class="accent" cx="34" cy="38" r="16"/><text x="34" y="44" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <text class="ink" x="60" y="45" font-size="20" font-weight="700">Cerebras</text>
+  <text class="mono accent" x="22" y="84" font-size="15" font-weight="700">gpt-oss-120b</text>
+  <text class="muted" font-size="15"><tspan x="22" y="110">picks the next tool calls</tspan><tspan x="22" y="134">in about half a second</tspan></text>
+</g>
+<path class="wire" d="M932 205 H986" marker-end="url(#a)"/>
+
+<g transform="translate(990,130)">
+  <rect class="card" width="260" height="150" rx="18" stroke-width="1.5"/>
+  <circle class="accent" cx="34" cy="38" r="16"/><text x="34" y="44" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+  <text class="ink" x="60" y="45" font-size="20" font-weight="700">Act</text>
+  <text class="muted" font-size="15"><tspan x="22" y="88">Real clicks and keys</tspan><tspan x="22" y="112">through the Chrome</tspan><tspan x="22" y="136">DevTools Protocol</tspan></text>
+</g>
+
+<path class="wire" d="M1120 282 V350 H800 V286" marker-end="url(#a)"/>
+<rect class="labelbg" x="842" y="336" width="236" height="28" rx="6"/>
+<text class="muted" x="960" y="355" font-size="15" text-anchor="middle">new page snapshot, repeat</text>
+</svg>

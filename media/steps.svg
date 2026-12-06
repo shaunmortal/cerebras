@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="t d">
+<title id="t">Each step is one model call</title>
+<desc id="d">A bar chart of the live run. Step 1, 741 milliseconds at 1,770 tokens a second: typed Cerebras Systems and pressed Enter. Step 2, 423 milliseconds at 2,447 tokens a second: read the article text. Step 3, 406 milliseconds at 2,554 tokens a second: answered, founded in 2015. Total 1.6 seconds and $0.0011.</desc>
+<style>
+  .bg{fill:#faf7f4}.ink{fill:#0b0c10}.muted{fill:#5b5f6b}.rule{stroke:#e2dcd5}.accent{fill:#f05a28}.ok{fill:#16794c}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  @media (prefers-color-scheme: dark){.bg{fill:#111216}.ink{fill:#f3f4f6}.muted{fill:#a3a7b3}.rule{stroke:#2c2f37}.ok{fill:#4ade80}}
+</style>
+<rect class="bg" width="1280" height="340" rx="24"/>
+
+<text class="ink" x="40" y="58" font-size="26" font-weight="700">Each step is one model call.</text>
+<text class="muted" x="40" y="88" font-size="18">On Cerebras, every one took under a second.</text>
+<text class="ink" x="1240" y="58" font-size="26" font-weight="700" text-anchor="end">1.6 s · <tspan class="ok">$0.0011</tspan></text>
+<text class="muted" x="1240" y="88" font-size="18" text-anchor="end">for the whole task</text>
+
+<g class="rule" stroke-width="1.5" stroke-dasharray="4 6">
+  <line x1="170" y1="118" x2="170" y2="290"/><line x1="310" y1="118" x2="310" y2="290"/><line x1="450" y1="118" x2="450" y2="290"/><line x1="590" y1="118" x2="590" y2="290"/><line x1="730" y1="118" x2="730" y2="290"/>
+</g>
+<g class="muted" font-size="13" text-anchor="middle">
+  <text x="170" y="312">0</text><text x="310" y="312">250 ms</text><text x="450" y="312">500 ms</text><text x="590" y="312">750 ms</text><text x="730" y="312">1 s</text>
+</g>
+
+<text class="ink" x="40" y="155" font-size="17" font-weight="700">Step 1</text>
+<rect class="accent" x="170" y="130" width="415" height="38" rx="9"/>
+<text class="mono" x="184" y="155" font-size="15" font-weight="700" fill="#ffffff">741 ms · 1,770 tok/s</text>
+<text class="ink" x="790" y="155" font-size="17">typed “Cerebras Systems” and pressed Enter</text>
+
+<text class="ink" x="40" y="215" font-size="17" font-weight="700">Step 2</text>
+<rect class="accent" x="170" y="190" width="237" height="38" rx="9"/>
+<text class="mono" x="184" y="215" font-size="15" font-weight="700" fill="#ffffff">423 ms · 2,447 tok/s</text>
+<text class="ink" x="790" y="215" font-size="17">read the article text</text>
+
+<text class="ink" x="40" y="275" font-size="17" font-weight="700">Step 3</text>
+<rect class="accent" x="170" y="250" width="227" height="38" rx="9"/>
+<text class="mono" x="184" y="275" font-size="15" font-weight="700" fill="#ffffff">406 ms · 2,554 tok/s</text>
+<text class="ink" x="790" y="275" font-size="17">answered: <tspan font-weight="700">founded in 2015</tspan></text>
+</svg>
